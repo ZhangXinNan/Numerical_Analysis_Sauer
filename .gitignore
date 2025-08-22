@@ -1,0 +1,13 @@
+
+.vsocde/
+.idea/
+
+.DS_Store
+*.zip
+*.tar
+*.zip
+*.py[cod]
+__pycache__/
+
+
+
