@@ -1,0 +1,23 @@
+
+- CHAPTER 3 Interpolation 138
+  - 3.1 Data and Interpolating Functions 139
+    - 3.1.1 Lagrange interpolation 140
+    - 3.1.2 Newton’s divided differences 141
+    - 3.1.3 How many degree d polynomials pass through n points? 144
+    - 3.1.4 Code for interpolation 145
+    - 3.1.5 Representing functions by approximating polynomials 147
+  - 3.2 Interpolation Error 151
+    - 3.2.1 Interpolation error formula 151
+    - 3.2.2 Proof of Newton form and error formula 153
+    - 3.2.3 Runge phenomenon 155
+  - 3.3 Chebyshev Interpolation 158
+    - 3.3.1 Chebyshev’s theorem 158
+    - 3.3.2 Chebyshev polynomials 160
+    - 3.3.3 Change of interval 162
+  - 3.4 Cubic Splines 166
+    - 3.4.1 Properties of splines 167
+    - 3.4.2 Endpoint conditions 173
+  - 3.5 Bézier Curves 179
+  - Reality Check 3: Fonts from Bézier curves 183
+    - Software and Further Reading 187
+
